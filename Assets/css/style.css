@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.img-top {
+    position: relative;
+    z-index: 1;          /* Bring it to the front */
+     /* Pull it downward to overlap */
+}
+
+/* Bottom image2 */
+.img-bottom {
+    position: relative;
+    z-index: 2;         /* Behind the top image */
+    margin-left:-150px;    /* Push it down slightly */
+}

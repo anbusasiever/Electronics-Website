@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <!--Tailwind CSS-->
+    <link rel="stylesheet" href="Assets/css/output.css">
+    <!--Bootstrap Icons-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <h2 class="bg-teal-600 p-4 text-white text-center"> SUMMER SALE IS BACK! GET UPTO 40% DISCOUNT ON HEADPHONES! </h2>       
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow-md px-4 md:px-10 py-4 flex items-center justify-between">
+        <!-- Logo -->
+        <a href="./index.html"><img src="./assets/images/logo.png" class="h-8"></a>
+
+        <!-- Tabs -->
+        <div id="menu" class="block md:flex flex-col md:flex-row gap-6 font-medium text-gray-700 md:static top-16 left-0 w-full md:w-auto bg-white md:bg-transparent p-4 md:p-0 shadow md:shadow-none">
+            <a href="./categories.html" class="hover:text-teal-600">CATEGORIES</a>
+            <a href="./aboutus.html" class="hover:text-teal-600">ABOUT US</a>
+        </div>
+        <!-- Right Section -->
+        <div class="flex items-center gap-4">
+
+            <!-- Search -->
+            <div class="flex items-center border border-teal-500 rounded-full px-3 py-1">
+                <input type="text" placeholder="Search" class="outline-none text-sm px-2 w-24 md:w-auto">
+                <i class="fa-solid fa-magnifying-glass text-gray-600"></i>
+            </div>
+
+            <!-- Icons -->
+            <a href="./cart.html"><i class="text-xl cursor-pointer"></i></a>
+            <i class="bi bi-cart3 text-xl cursor-pointer font-bold"></i>
+            <i class="bi bi-person text-xl font-bold"></i>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="bg-teal-600 text-white text-2xl font-semibold px-6 py-4"> My Cart </div>
+    <!-- Main Grid -->
+    <div class="p-4 md:p-8 lg:p-16 grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+        <!-- LEFT: Cart Items -->
+        <div class="lg:col-span-2 space-y-4">
+
+            <!-- Item Card -->
+            <div class="flex flex-col sm:flex-row gap-4 bg-white p-4 rounded-lg shadow">
+                <img src="./assets/images/accessories pro 1.png"
+                    class="sm:w-32 h-32 object-cover rounded-lg shadow-md" />
+
+                <div class="flex-1 flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-lg font-semibold">Xiaomi Redmi 5 Active Speaker</h2>
+                        <p class="text-gray-600">Xiaomi</p>
+                    </div>
+
+                    <div class="flex items-center gap-4 mt-4">
+                        <button class="px-3 py-1 text-xl border rounded">-</button>
+                        <span class="px-4 py-1 rounded bg-teal-600 text-white">1</span>
+                        <button class="px-3 py-1 border rounded">+</button>
+                    </div>
+
+                    <p class="text-lg font-semibold mt-3">₹1200</p>
+                </div>
+            </div>
+
+            <!-- Duplicate Item 2 -->
+            <div class="flex flex-col sm:flex-row gap-4 bg-white p-4 rounded-lg shadow">
+                <img src="./assets/images/accessories pro 1.png"
+                    class="w-full sm:w-32 h-32 object-cover rounded-lg shadow-md" />
+
+                <div class="flex-1 flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-lg font-semibold">Ajaaz Wireless Keyboard</h2>
+                        <p class="text-gray-600">Ajaaz</p>
+                    </div>
+
+                    <div class="flex items-center gap-4 mt-4">
+                        <button class="px-3 py-1 text-xl border rounded">-</button>
+                        <span class="px-4 py-1 rounded bg-teal-600 text-white">1</span>
+                        <button class="px-3 py-1 border rounded">+</button>
+                    </div>
+
+                    <p class="text-lg font-semibold mt-3">₹1650</p>
+                </div>
+            </div>
+
+            <!-- Duplicate Item 3 -->
+            <div class="flex flex-col sm:flex-row gap-4 bg-white p-4 rounded-lg shadow">
+                <img src="./assets/images/accessories pro 1.png"
+                    class="w-full sm:w-32 h-32 object-cover rounded-lg shadow-md" />
+
+                <div class="flex-1 flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-lg font-semibold">Amazon Alexa Echo Speaker</h2>
+                        <p class="text-gray-600">Amazon</p>
+                    </div>
+
+                    <div class="flex items-center gap-4 mt-4">
+                        <button class="px-3 py-1 text-xl border rounded">-</button>
+                        <span class="px-4 py-1 rounded bg-teal-600 text-white">1</span>
+                        <button class="px-3 py-1 border rounded">+</button>
+                    </div>
+
+                    <p class="text-lg font-semibold mt-3">₹11,730</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT: Order Summary -->
+        <div class="bg-teal-50 p-6 rounded-lg shadow lg:sticky lg:top-6 h-fit">
+            <h2 class="text-xl font-semibold mb-4">Order Summary</h2>
+
+            <div class="space-y-2">
+                <div class="flex justify-between">
+                    <span>Subtotal</span>
+                    <span>₹14,580</span>
+                </div>
+
+                <div class="flex justify-between">
+                    <span>Delivery Charges</span>
+                    <span>₹0</span>
+                </div>
+
+                <div class="flex justify-between">
+                    <span>Discount</span>
+                    <span>-₹220</span>
+                </div>
+
+                <hr class="my-4">
+
+                <div class="flex justify-between font-semibold text-lg">
+                    <span>Total</span>
+                    <span>₹14,360</span>
+                </div>
+                <a href="./checkout.html">
+                    <button class="w-full mt-6 bg-teal-600 text-white py-3 rounded-lg hover:bg-teal-700 transition">
+                    CHECKOUT
+                    </button>
+                </a>
+                
+                <p class="text-sm text-gray-500 mt-4 text-center">
+                    <i class="fa-solid fa-lock mr-2"></i>100% Secure Payments
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!--Footer Section-->
+
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+            <!-- DISCOVER -->
+            <div>
+                <h3 class="text-xl font-bold mb-4">DISCOVER</h3>
+                <ul class="space-y-2 text-xl font-bold">
+                    <li><a href="#" class="text-white">Delivery Terms</a></li>
+                    <li><a href="#" class="text-white">Contact Us</a></li>
+                    <li><a href="#" class="text-white">How to Place Order</a></li>
+                    <li><a href="#" class="text-white">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- CONTINUE SHOPPING -->
+            <div>
+                <h3 class="text-xl font-bold mb-4">CONTINUE SHOPPING</h3>
+                <ul class="space-y-2 text-xl font-bold">
+                    <li>Small Gadgets</a></li>
+                    <li>Gaming</a></li>
+                    <li>Smart Watch</a></li>
+                    <li>Headphones</a></li>
+                </ul>
+            </div>
+
+            <!-- ADDRESS -->
+            <div>
+                <h3 class="text-xl font-bold mb-4">S.T.TECH</h3>
+                <p class="text-xl font-bold text-white leading-7">
+                    No.5, South Fairlands,<br>
+                    Yercaud Main Road, Salem, <br>
+                    Tamilnadu
+                </p>
+                <p class="mb-2 text-xl font-bold">
+                    +91 90000 90101<br>
+                    +91 92102 54879<br>
+                    info@srtech.com
+                </p>
+            </div>
+
+        </div>
+        
+        <hr> <!--Horizontal Line-->
+
+        <!-- Social Icons -->
+        <div class="flex justify-center gap-6 mb-4 text-xl p-4">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a> 
+        </div>
+                
+        <!-- Copyright -->        
+        <p class="text-center text-white mt-8">
+            S.T. TECH © 2020 All Rights Reserved.
+        </p>
+    </footer>
+    
+</body>
+</html>

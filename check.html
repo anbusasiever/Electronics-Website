@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!--Tailwind CSS-->
+    <link rel="stylesheet" href="Assets/css/output.css">
+    <!--Bootstrap Icons-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+
+    <!-- Header -->
+<div class="bg-teal-600 text-white text-2xl font-semibold px-6 py-4">
+    My Cart
+</div>
+
+<!-- Main Grid -->
+<div class="p-4 md:p-8 lg:p-16 grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+    <!-- LEFT: Cart Items -->
+    <div class="lg:col-span-2 space-y-4">
+
+        <!-- Item Card -->
+        <div class="flex flex-col sm:flex-row gap-4 bg-white p-4 rounded-lg shadow">
+            <img src="./assets/images/accessories pro 1.png"
+                 class="w-full sm:w-32 h-32 object-cover rounded-lg shadow-md" />
+
+            <div class="flex-1 flex flex-col justify-between">
+                <div>
+                    <h2 class="text-lg font-semibold">Xiaomi Redmi 5 Active Speaker</h2>
+                    <p class="text-gray-600">Xiaomi</p>
+                </div>
+
+                <div class="flex items-center gap-4 mt-4">
+                    <button class="px-3 py-1 text-xl border rounded">-</button>
+                    <span class="px-4 py-1 rounded bg-teal-600 text-white">1</span>
+                    <button class="px-3 py-1 border rounded">+</button>
+                </div>
+
+                <p class="text-lg font-semibold mt-3">₹1200</p>
+            </div>
+        </div>
+
+        <!-- Duplicate Item 2 -->
+        <div class="flex flex-col sm:flex-row gap-4 bg-white p-4 rounded-lg shadow">
+            <img src="./assets/images/accessories pro 1.png"
+                 class="w-full sm:w-32 h-32 object-cover rounded-lg shadow-md" />
+
+            <div class="flex-1 flex flex-col justify-between">
+                <div>
+                    <h2 class="text-lg font-semibold">Ajaaz Wireless Keyboard</h2>
+                    <p class="text-gray-600">Ajaaz</p>
+                </div>
+
+                <div class="flex items-center gap-4 mt-4">
+                    <button class="px-3 py-1 text-xl border rounded">-</button>
+                    <span class="px-4 py-1 rounded bg-teal-600 text-white">1</span>
+                    <button class="px-3 py-1 border rounded">+</button>
+                </div>
+
+                <p class="text-lg font-semibold mt-3">₹1650</p>
+            </div>
+        </div>
+
+        <!-- Duplicate Item 3 -->
+        <div class="flex flex-col sm:flex-row gap-4 bg-white p-4 rounded-lg shadow">
+            <img src="./assets/images/accessories pro 1.png"
+                 class="w-full sm:w-32 h-32 object-cover rounded-lg shadow-md" />
+
+            <div class="flex-1 flex flex-col justify-between">
+                <div>
+                    <h2 class="text-lg font-semibold">Amazon Alexa Echo Speaker</h2>
+                    <p class="text-gray-600">Amazon</p>
+                </div>
+
+                <div class="flex items-center gap-4 mt-4">
+                    <button class="px-3 py-1 text-xl border rounded">-</button>
+                    <span class="px-4 py-1 rounded bg-teal-600 text-white">1</span>
+                    <button class="px-3 py-1 border rounded">+</button>
+                </div>
+
+                <p class="text-lg font-semibold mt-3">₹11,730</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- RIGHT: Order Summary -->
+    <div class="bg-teal-50 p-6 rounded-lg shadow lg:sticky lg:top-6 h-fit">
+        <h2 class="text-xl font-semibold mb-4">Order Summary</h2>
+
+        <div class="space-y-2">
+            <div class="flex justify-between">
+                <span>Subtotal</span>
+                <span>₹14,580</span>
+            </div>
+
+            <div class="flex justify-between">
+                <span>Delivery Charges</span>
+                <span>₹0</span>
+            </div>
+
+            <div class="flex justify-between">
+                <span>Discount</span>
+                <span>-₹220</span>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="flex justify-between font-semibold text-lg">
+                <span>Total</span>
+                <span>₹14,360</span>
+            </div>
+
+            <button class="w-full mt-6 bg-teal-600 text-white py-3 rounded-lg hover:bg-teal-700 transition">
+                CHECKOUT
+            </button>
+
+            <p class="text-sm text-gray-500 mt-4 text-center">
+                <i class="fa-solid fa-lock mr-2"></i>100% Secure Payments
+            </p>
+        </div>
+    </div>
+
+</div>
+
+
+<!--Link Javascript-->
+    <script src="Assets/js/script.js"></script>
+
+</body>
+</html>
